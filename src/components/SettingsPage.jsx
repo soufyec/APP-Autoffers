@@ -13,22 +13,22 @@ export default function SettingsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-2xl font-bold text-gray-800">Paramètres</h2>
-        <p className="text-gray-500 mt-1">Configurez votre espace CRM</p>
+        <h2 className="text-2xl font-bold text-gray-800">Configuración</h2>
+        <p className="text-gray-500 mt-1">Configura tu espacio CRM</p>
       </div>
 
       {saved && (
         <div className="bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded-lg text-sm">
-          Paramètres enregistrés avec succès !
+          ¡Configuración guardada con éxito!
         </div>
       )}
 
       <form onSubmit={handleSave} className="bg-white rounded-xl shadow-sm border border-gray-200 p-6 space-y-6">
         <div>
-          <h3 className="text-md font-semibold text-gray-800 mb-4">Informations entreprise</h3>
+          <h3 className="text-md font-semibold text-gray-800 mb-4">Información de la empresa</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-sm font-medium text-gray-600 mb-1">Nom de l'entreprise</label>
+              <label className="block text-sm font-medium text-gray-600 mb-1">Nombre de la empresa</label>
               <input
                 type="text"
                 defaultValue="Autoffers ESSMO"
@@ -36,7 +36,7 @@ export default function SettingsPage() {
               />
             </div>
             <div>
-              <label className="block text-sm font-medium text-gray-600 mb-1">Téléphone</label>
+              <label className="block text-sm font-medium text-gray-600 mb-1">Teléfono</label>
               <input
                 type="tel"
                 defaultValue="0555 00 00 00"
@@ -47,16 +47,16 @@ export default function SettingsPage() {
               <label className="block text-sm font-medium text-gray-600 mb-1">Email</label>
               <input
                 type="email"
-                defaultValue="contact@autoffers-essmo.com"
+                defaultValue="contacto@autoffers-essmo.com"
                 className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
               />
             </div>
             <div>
-              <label className="block text-sm font-medium text-gray-600 mb-1">Adresse</label>
+              <label className="block text-sm font-medium text-gray-600 mb-1">Dirección</label>
               <input
                 type="text"
                 defaultValue=""
-                placeholder="Adresse complète"
+                placeholder="Dirección completa"
                 className="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
               />
             </div>
@@ -69,7 +69,7 @@ export default function SettingsPage() {
             className="flex items-center gap-2 px-5 py-2.5 bg-primary text-white rounded-lg text-sm font-medium hover:bg-primary-light cursor-pointer"
           >
             <Save size={16} />
-            Enregistrer
+            Guardar
           </button>
         </div>
       </form>

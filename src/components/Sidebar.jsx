@@ -1,11 +1,12 @@
-import { LayoutDashboard, Car, PlusCircle, Users, Settings, LogOut } from 'lucide-react'
+import { LayoutDashboard, Car, PlusCircle, Users, Settings, LogOut, Download } from 'lucide-react'
 
 const navItems = [
-  { id: 'dashboard', label: 'Tableau de bord', icon: LayoutDashboard },
-  { id: 'offers', label: 'Offres', icon: Car },
-  { id: 'new-offer', label: 'Nouvelle offre', icon: PlusCircle },
-  { id: 'clients', label: 'Clients', icon: Users },
-  { id: 'settings', label: 'Paramètres', icon: Settings },
+  { id: 'dashboard', label: 'Panel principal', icon: LayoutDashboard },
+  { id: 'offers', label: 'Ofertas', icon: Car },
+  { id: 'new-offer', label: 'Nueva oferta', icon: PlusCircle },
+  { id: 'clients', label: 'Clientes', icon: Users },
+  { id: 'accounting', label: 'Contabilidad', icon: Download },
+  { id: 'settings', label: 'Configuración', icon: Settings },
 ]
 
 export default function Sidebar({ currentView, onNavigate }) {
@@ -36,7 +37,7 @@ export default function Sidebar({ currentView, onNavigate }) {
       <div className="p-4 border-t border-primary-light">
         <button className="w-full flex items-center gap-3 px-4 py-2.5 rounded-lg text-sm text-gray-300 hover:bg-primary-light/50 hover:text-white cursor-pointer">
           <LogOut size={18} />
-          Déconnexion
+          Cerrar sesión
         </button>
       </div>
     </aside>

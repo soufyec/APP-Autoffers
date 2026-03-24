@@ -1,10 +1,11 @@
 import { useState } from 'react'
-import { Menu, X } from 'lucide-react'
+import { Menu } from 'lucide-react'
 import Sidebar from './components/Sidebar'
 import Dashboard from './components/Dashboard'
 import OffersList from './components/OffersList'
 import OfferForm from './components/OfferForm'
 import ClientsList from './components/ClientsList'
+import AccountingPage from './components/AccountingPage'
 import SettingsPage from './components/SettingsPage'
 import './App.css'
 
@@ -22,6 +23,8 @@ function App() {
         return <OfferForm onNavigate={setCurrentView} />
       case 'clients':
         return <ClientsList />
+      case 'accounting':
+        return <AccountingPage />
       case 'settings':
         return <SettingsPage />
       default:
@@ -36,7 +39,7 @@ function App() {
 
   return (
     <div className="flex min-h-screen">
-      {/* Mobile overlay */}
+      {/* Overlay móvil */}
       {sidebarOpen && (
         <div
           className="fixed inset-0 bg-black/50 z-40 lg:hidden"
@@ -44,14 +47,14 @@ function App() {
         />
       )}
 
-      {/* Sidebar */}
+      {/* Barra lateral */}
       <div className={`fixed inset-y-0 left-0 z-50 lg:static lg:z-auto transition-transform duration-200 ${
         sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
       }`}>
         <Sidebar currentView={currentView} onNavigate={handleNavigate} />
       </div>
 
-      {/* Main content */}
+      {/* Contenido principal */}
       <main className="flex-1 min-w-0">
         <header className="bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between lg:justify-end">
           <button
